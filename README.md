@@ -1,4 +1,4 @@
-# 📘 Finetuning Large Language Models — Course Summary
+# 📘 Finetuning Large Language Models — A glance
 
 ## 🚀 What You’ll Learn
 - Learn the **fundamentals of finetuning** a large language model (LLM)
